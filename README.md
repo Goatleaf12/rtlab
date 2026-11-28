@@ -161,6 +161,15 @@ python3 rtlab.py report examples/results-idle.json
 python3 rtlab.py report --compare examples/results-idle.json examples/results-loaded.json
 ```
 
+## Codelab / Tutorial
+
+**[Measuring real-time latency on QNX 8.0 in QEMU with rtlab](https://goatleaf12.github.io/rtlab/)** —
+a step-by-step codelab: cross-compile with `qcc`, inject the suite
+into a QNX image with `mkqnximage`, boot headlessly in QEMU, measure
+timer jitter / IPC round-trip / pulse latency, and gate the results
+in CI with budgets and regression diffs. Written from real runs on
+QNX SDP 8.0 + QEMU; every command and number in it is real output.
+
 ## Selftest
 
 ```sh
