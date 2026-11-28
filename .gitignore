@@ -1,0 +1,19 @@
+# rtlab - generated artifacts, never committed
+
+# mkqnximage work dir (system images, build files, host keys)
+image/
+
+# per-run outputs (results.json, transcript.log, qemu.out, qemu.pid)
+runs/
+
+# built suite binaries (rebuild with: python3 rtlab.py build)
+suite/rtlab_suite_x86_64
+suite/rtlab_suite_aarch64
+
+# python bytecode
+__pycache__/
+*.pyc
+
+# pidfiles / scratch
+*.pid
+fresh-clone-test.log

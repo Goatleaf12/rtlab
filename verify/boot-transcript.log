@@ -1,0 +1,31 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+# ---> Starting devb
+---> Mounting file systems
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+RTLAB-SUITE-BEGIN
+rtlab_suite: note: ClockPeriod(100us) not permitted, continuing
+{"benchmark":"timer_jitter","samples":1000,"min_us":0.01,"mean_us":401.22,"p99_us":3805.86,"max_us":16434.38,"cycles_per_sec":1494441276,"unit_note":"emulated-relative"}
+{"benchmark":"ipc_roundtrip","samples":1000,"min_us":19.98,"mean_us":25.31,"p99_us":51.81,"max_us":261.72,"cycles_per_sec":1494441276,"unit_note":"emulated-relative"}
+{"benchmark":"pulse_latency","samples":1000,"min_us":6.86,"mean_us":20.04,"p99_us":104.27,"max_us":557.70,"cycles_per_sec":1494441276,"unit_note":"emulated-relative"}
+RTLAB-SUITE-END rc=0
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:21
+Startup complete
+QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64

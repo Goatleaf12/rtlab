@@ -1,0 +1,49 @@
+{
+  "tool": "rtlab",
+  "run_id": "20261128-115537",
+  "timestamp": "2026-11-28T11:55:50+00:00",
+  "arch": "x86_64",
+  "target": "QEMU (TCG, no KVM)",
+  "samples": 1000,
+  "period_ms": 2,
+  "load": true,
+  "suite_rc": 0,
+  "boot_elapsed_s": 13.14,
+  "benchmarks": [
+    {
+      "benchmark": "timer_jitter",
+      "samples": 1000,
+      "min_us": 0.16,
+      "mean_us": 2772.8,
+      "p99_us": 42733.87,
+      "max_us": 96443.52,
+      "cycles_per_sec": 1490331952,
+      "unit_note": "emulated-relative",
+      "load": true,
+      "period_us": 2000,
+      "tick_us": 1000.0
+    },
+    {
+      "benchmark": "ipc_roundtrip",
+      "samples": 1000,
+      "min_us": 20.12,
+      "mean_us": 22.68,
+      "p99_us": 84.24,
+      "max_us": 153.96,
+      "cycles_per_sec": 1490331952,
+      "unit_note": "emulated-relative",
+      "load": true
+    },
+    {
+      "benchmark": "pulse_latency",
+      "samples": 1000,
+      "min_us": 12.13,
+      "mean_us": 16.04,
+      "p99_us": 88.19,
+      "max_us": 501.12,
+      "cycles_per_sec": 1490331952,
+      "unit_note": "emulated-relative",
+      "load": true
+    }
+  ]
+}

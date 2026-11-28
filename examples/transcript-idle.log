@@ -1,0 +1,28 @@
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+---> Starting slogger2
+---> Starting PCI Services
+---> Starting fsevmgr
+---> Starting devb
+# Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+---> Mounting file systems
+
+---> Mounting file systems
+---> Starting Networking
+---> Starting sshd
+Memory fault (core dumped) 
+---> Starting misc
+RTLAB-SUITE-BEGIN
+{"benchmark":"timer_jitter","samples":1000,"min_us":0.03,"mean_us":310.51,"p99_us":2515.87,"max_us":38383.74,"cycles_per_sec":1494922123,"unit_note":"emulated-relative","load":false,"period_us":2000,"tick_us":1000.00}
+{"benchmark":"ipc_roundtrip","samples":1000,"min_us":20.41,"mean_us":31.10,"p99_us":84.75,"max_us":377.56,"cycles_per_sec":1494922123,"unit_note":"emulated-relative","load":false}
+{"benchmark":"pulse_latency","samples":1000,"min_us":6.26,"mean_us":27.01,"p99_us":153.10,"max_us":3017.28,"cycles_per_sec":1494922123,"unit_note":"emulated-relative","load":false}
+RTLAB-SUITE-END rc=0
+
+To exit QEMU, type <ctrl>a x
+
+[?7h
